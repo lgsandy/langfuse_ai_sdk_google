@@ -1,0 +1,24 @@
+{
+  "name": "fastify_langfuse_ai_sdk",
+  "version": "1.0.0",
+  "description": "connect langfuse app to fastify with vertial ai sdk",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Santosh Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.21",
+    "@ai-sdk/openai": "^3.0.25",
+    "@langfuse/otel": "^4.5.1",
+    "@langfuse/tracing": "^4.5.1",
+    "@opentelemetry/sdk-node": "^0.211.0",
+    "@sidequest/sqlite-backend": "^1.13.7",
+    "ai": "^6.0.70",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.7.4",
+    "sidequest": "^1.13.6",
+    "uuid": "^13.0.0"
+  }
+}
